@@ -6,7 +6,7 @@ state = {
 	state_category = megalopolis
 
 	resources={
-		steel=300
+		steel=200
 		chromium=150
 	}
 

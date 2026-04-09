@@ -1,3 +1,4 @@
+# Need to Add in this from the base game, otherwise the low legitmacy breaks. Same as Vanilla though
 MAN_low_legitimacy_clear_all = {
 	if = {
 		limit = { has_idea = MAN_low_legitimacy_1 }
@@ -64,47 +65,69 @@ MAN_low_legitimacy_level_down = {
 	}
 }
 
-MAN_low_legitimacy_level_down_twice = {
+# Manchuko Marco Polo Bridge Debuffs
+MAN_intervene_in_china_level_down = {
+
 	if = {
-		limit = { has_idea = MAN_low_legitimacy_1 }
-		remove_ideas = MAN_low_legitimacy_1
+		limit = { has_idea = MAN_intervene_in_china_1 }
+		remove_ideas = MAN_intervene_in_china_1
 	}
+
 	if = {
-		limit = { has_idea = MAN_low_legitimacy_2 }
-		remove_ideas = MAN_low_legitimacy_2
-	}
-	if = {
-		limit = { has_idea = MAN_low_legitimacy_3 }
+		limit = { has_idea = MAN_intervene_in_china_2 }
 		swap_ideas = {
-			remove_idea = MAN_low_legitimacy_3
-			add_idea = MAN_low_legitimacy_1
+			remove_idea = MAN_intervene_in_china_2
+			add_idea = MAN_intervene_in_china_1
 		}
 	}
+
 	if = {
-		limit = { has_idea = MAN_low_legitimacy_4 }
+		limit = { has_idea = MAN_intervene_in_china_3 }
 		swap_ideas = {
-			remove_idea = MAN_low_legitimacy_4
-			add_idea = MAN_low_legitimacy_2
+			remove_idea = MAN_intervene_in_china_3
+			add_idea = MAN_intervene_in_china_2
 		}
 	}
+
 	if = {
-		limit = { has_idea = MAN_low_legitimacy_5 }
+		limit = { has_idea = MAN_intervene_in_china_4 }
 		swap_ideas = {
-			remove_idea = MAN_low_legitimacy_5
-			add_idea = MAN_low_legitimacy_3
+			remove_idea = MAN_intervene_in_china_4
+			add_idea = MAN_intervene_in_china_3
+		}
+	}
+
+	if = {
+		limit = { has_idea = MAN_intervene_in_china_5 }
+		swap_ideas = {
+			remove_idea = MAN_intervene_in_china_5
+			add_idea = MAN_intervene_in_china_4
 		}
 	}
 }
 
-MAN_add_or_modify_state_shintoism = {
-	IF = {
-		limit = {
-			NOT = { has_dynamic_modifier = { modifier = MAN_state_shintoism_dm } }
-		}
-		custom_effect_tooltip = MAN_add_state_shinotism_modifier_tt
-		hidden_effect = { add_dynamic_modifier = { modifier = MAN_state_shintoism_dm } }
+MAN_intervene_in_china_remove = {
+
+	if = {
+		limit = { has_idea = MAN_intervene_in_china_5 }
+		remove_ideas = MAN_intervene_in_china_5
 	}
-	ELSE = {
-		custom_effect_tooltip = MAN_modify_state_shinotism_modifier_tt
+
+	if = {
+		limit = { has_idea = MAN_intervene_in_china_4 }
+		remove_ideas = MAN_intervene_in_china_4
 	}
+
+	if = {
+		limit = { has_idea = MAN_intervene_in_china_3 }
+		remove_ideas = MAN_intervene_in_china_3
+	}
+
+	if = {
+		limit = { has_idea = MAN_intervene_in_china_2 }
+		remove_ideas = MAN_intervene_in_china_2
+	}
+	else = {		
+		remove_ideas = MAN_intervene_in_china_1
+	}	
 }

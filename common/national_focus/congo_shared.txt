@@ -776,21 +776,9 @@
 		}
 
 		available = { 
-			OR = {
-				AND = {
-					original_tag = BEL
-					BEL = {
-						any_subject_country = {
-							original_tag = COG
-						}
-					}
-				}
-				AND = {
-					original_tag = COG
-					COG = {
-						is_subject_of = BEL
-					}
-				}
+			any_country = {
+				original_tag = COG
+				is_subject_of = BEL
 			}
 			NOT = {	
 				OR = {
@@ -1179,21 +1167,9 @@
 		}
 
 		available = { 
-			OR = {
-				AND = {
-					original_tag = BEL
-					BEL = {
-						any_subject_country = {
-							original_tag = COG
-						}
-					}
-				}
-				AND = {
-					original_tag = COG
-					COG = {
-						is_subject_of = BEL
-					}
-				}
+			any_country = {
+				original_tag = COG
+				is_subject_of = BEL
 			}
 			NOT = {	
 				OR = {
@@ -1383,21 +1359,9 @@
 		}
 
 		available = { 
-			OR = {
-				AND = {
-					original_tag = BEL
-					BEL = {
-						any_subject_country = {
-							original_tag = COG
-						}
-					}
-				}
-				AND = {
-					original_tag = COG
-					COG = {
-						is_subject_of = BEL
-					}
-				}
+			any_country = {
+				original_tag = COG
+				is_subject_of = BEL
 			}
 			NOT = {	
 				OR = {
@@ -1547,21 +1511,9 @@
 		text_icon = CONGO_BEL_COG_focus_style
 
 		available = { 
-			OR = {
-				AND = {
-					original_tag = BEL
-					BEL = {
-						any_subject_country = {
-							original_tag = COG
-						}
-					}
-				}
-				AND = {
-					original_tag = COG
-					COG = {
-						is_subject_of = BEL
-					}
-				}
+			any_country = {
+				original_tag = COG
+				is_subject_of = BEL
 			}
 			AND = {
 				OR = {
@@ -2064,22 +2016,10 @@
 			CONGO_is_a_congo_viable_nation = yes 
 		}
 
-		available = {
-			OR = {
-				AND = {
-					original_tag = BEL
-					BEL = {
-						any_subject_country = {
-							original_tag = COG
-						}
-					}
-				}
-				AND = {
-					original_tag = COG
-					COG = {
-						is_subject_of = BEL
-					}
-				}
+		available = { 
+			any_country = {
+				original_tag = COG
+				is_subject_of = BEL
 			}
 			custom_trigger_tooltip = {
 				tooltip = CONGO_jungle_industry_available_tt
@@ -2516,26 +2456,14 @@
 		}
 
 		available = { 
-			OR = {
-				AND = {
-					original_tag = BEL
-					BEL = {
-						any_subject_country = {
-							original_tag = COG
-						}
-					}
-				}
-				AND = {
-					original_tag = COG
-					COG = {
-						is_subject_of = BEL
-					}
-				}
+			any_country = {
+				original_tag = COG
+				is_subject_of = BEL
 			}
 			OR = {
 				AND = {
-					any_country_with_original_tag = {
-						original_tag_to_check = FRA
+					any_country = {
+						original_tag = FRA
 						has_capitulated = yes
 					}
 					772 = {
@@ -2737,21 +2665,9 @@
 
 
 		available = { 
-			OR = {
-				AND = {
-					original_tag = BEL
-					BEL = {
-						any_subject_country = {
-							original_tag = COG
-						}
-					}
-				}
-				AND = {
-					original_tag = COG
-					COG = {
-						is_subject_of = BEL
-					}
-				}
+			any_country = {
+				original_tag = COG
+				is_subject_of = BEL
 			}
 			OR = {
 				original_tag = BEL
@@ -3032,21 +2948,9 @@
 					is_owned_and_controlled_by = COG
 				}
 			}
-			OR = {
-				AND = {
-					original_tag = BEL
-					BEL = {
-						any_subject_country = {
-							original_tag = COG
-						}
-					}
-				}
-				AND = {
-					original_tag = COG
-					COG = {
-						is_subject_of = BEL
-					}
-				}
+			any_country = {
+				original_tag = COG
+				is_subject_of = BEL
 			}
 			NOT = {	
 				OR = {
@@ -3168,21 +3072,9 @@
 		}
 
 		available = { 
-			OR = {
-				AND = {
-					original_tag = BEL
-					BEL = {
-						any_subject_country = {
-							original_tag = COG
-						}
-					}
-				}
-				AND = {
-					original_tag = COG
-					COG = {
-						is_subject_of = BEL
-					}
-				}
+			any_country = {
+				original_tag = COG
+				is_subject_of = BEL
 			}
 			NOT = {	
 				OR = {
@@ -3344,21 +3236,9 @@
 					}
 				}
 			}
-			OR = {
-				AND = {
-					original_tag = BEL
-					BEL = {
-						any_subject_country = {
-							original_tag = COG
-						}
-					}
-				}
-				AND = {
-					original_tag = COG
-					COG = {
-						is_subject_of = BEL
-					}
-				}
+			any_country = {
+				original_tag = COG
+				is_subject_of = BEL
 			}
 			NOT = {	
 				OR = {
@@ -3562,21 +3442,9 @@
 		}
 
 		available = { 
-			OR = {
-				AND = {
-					original_tag = BEL
-					BEL = {
-						any_subject_country = {
-							original_tag = COG
-						}
-					}
-				}
-				AND = {
-					original_tag = COG
-					COG = {
-						is_subject_of = BEL
-					}
-				}
+			any_country = {
+				original_tag = COG
+				is_subject_of = BEL
 			}
 			custom_trigger_tooltip = {
 				tooltip = CONGO_jungle_industry_available_tt
@@ -3927,21 +3795,9 @@
 		}
 
 		available = { 
-			OR = {
-				AND = {
-					original_tag = BEL
-					BEL = {
-						any_subject_country = {
-							original_tag = COG
-						}
-					}
-				}
-				AND = {
-					original_tag = COG
-					COG = {
-						is_subject_of = BEL
-					}
-				}
+			any_country = {
+				original_tag = COG
+				is_subject_of = BEL
 			}
 			BEL = {
 				is_major = yes
@@ -4199,21 +4055,9 @@
 		}
 
 		available = { 
-			OR = {
-				AND = {
-					original_tag = BEL
-					BEL = {
-						any_subject_country = {
-							original_tag = COG
-						}
-					}
-				}
-				AND = {
-					original_tag = COG
-					COG = {
-						is_subject_of = BEL
-					}
-				}
+			any_country = {
+				original_tag = COG
+				is_subject_of = BEL
 			}
 			#NOT = {
 			#	has_global_flag = COG_force_publique_reformed_flag
@@ -4399,21 +4243,9 @@
 		}
 
 		available = { 
-			OR = {
-				AND = {
-					original_tag = BEL
-					BEL = {
-						any_subject_country = {
-							original_tag = COG
-						}
-					}
-				}
-				AND = {
-					original_tag = COG
-					COG = {
-						is_subject_of = BEL
-					}
-				}
+			any_country = {
+				original_tag = COG
+				is_subject_of = BEL
 			}
 			#NOT = {
 			#	has_global_flag = COG_force_publique_reformed_flag
@@ -4514,21 +4346,9 @@
 		}
 
 		available = { 
-			OR = {
-				AND = {
-					original_tag = BEL
-					BEL = {
-						any_subject_country = {
-							original_tag = COG
-						}
-					}
-				}
-				AND = {
-					original_tag = COG
-					COG = {
-						is_subject_of = BEL
-					}
-				}
+			any_country = {
+				original_tag = COG
+				is_subject_of = BEL
 			}
 			#NOT = {
 			#	has_global_flag = COG_force_publique_reformed_flag
@@ -4841,21 +4661,9 @@
 		}
 
 		available = { 
-			OR = {
-				AND = {
-					original_tag = BEL
-					BEL = {
-						any_subject_country = {
-							original_tag = COG
-						}
-					}
-				}
-				AND = {
-					original_tag = COG
-					COG = {
-						is_subject_of = BEL
-					}
-				}
+			any_country = {
+				original_tag = COG
+				is_subject_of = BEL
 			}
 			NOT = {	
 				OR = {
@@ -5071,21 +4879,9 @@
 		}
 
 		available = { 
-			OR = {
-				AND = {
-					original_tag = BEL
-					BEL = {
-						any_subject_country = {
-							original_tag = COG
-						}
-					}
-				}
-				AND = {
-					original_tag = COG
-					COG = {
-						is_subject_of = BEL
-					}
-				}
+			any_country = {
+				original_tag = COG
+				is_subject_of = BEL
 			}
 			CONGO_at_least_six_focuses_done = yes 
 			NOT = {	
@@ -5232,21 +5028,9 @@
 		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_HISTORICAL FOCUS_FILTER_TFV_AUTONOMY }
 
 		available = { 
-			OR = {
-				AND = {
-					original_tag = BEL
-					BEL = {
-						any_subject_country = {
-							original_tag = COG
-						}
-					}
-				}
-				AND = {
-					original_tag = COG
-					COG = {
-						is_subject_of = BEL
-					}
-				}
+			any_country = {
+				original_tag = COG
+				is_subject_of = BEL
 			}
 			custom_trigger_tooltip = {
 				tooltip = CONGO_jungle_industry_available_tt
@@ -5326,16 +5110,6 @@
 									is_ally_with = PREV
 								}
 								controls_state = 741
-							}
-						}
-						OR = {
-							controls_state = 1017
-							any_country = {
-								OR = {
-									is_subject_of = PREV
-									is_ally_with = PREV
-								}
-								controls_state = 1017
 							}
 						}
 					}
@@ -5751,21 +5525,9 @@
 		}
 
 		available = { 
-			OR = {
-				AND = {
-					original_tag = BEL
-					BEL = {
-						any_subject_country = {
-							original_tag = COG
-						}
-					}
-				}
-				AND = {
-					original_tag = COG
-					COG = {
-						is_subject_of = BEL
-					}
-				}
+			any_country = {
+				original_tag = COG
+				is_subject_of = BEL
 			}
 			#NOT = {
 			#	has_global_flag = COG_force_publique_reformed_flag
@@ -5864,21 +5626,9 @@
 		}
 
 		available = { 
-			OR = {
-				AND = {
-					original_tag = BEL
-					BEL = {
-						any_subject_country = {
-							original_tag = COG
-						}
-					}
-				}
-				AND = {
-					original_tag = COG
-					COG = {
-						is_subject_of = BEL
-					}
-				}
+			any_country = {
+				original_tag = COG
+				is_subject_of = BEL
 			}
 			NOT = {
 				has_global_flag = COG_force_publique_reformed_flag
@@ -6158,21 +5908,9 @@
 		}
 
 		available = { 
-			OR = {
-				AND = {
-					original_tag = BEL
-					BEL = {
-						any_subject_country = {
-							original_tag = COG
-						}
-					}
-				}
-				AND = {
-					original_tag = COG
-					COG = {
-						is_subject_of = BEL
-					}
-				}
+			any_country = {
+				original_tag = COG
+				is_subject_of = BEL
 			}
 			NOT = {	
 				OR = {
@@ -6300,21 +6038,9 @@
 		}
 
 		available = { 
-			OR = {
-				AND = {
-					original_tag = BEL
-					BEL = {
-						any_subject_country = {
-							original_tag = COG
-						}
-					}
-				}
-				AND = {
-					original_tag = COG
-					COG = {
-						is_subject_of = BEL
-					}
-				}
+			any_country = {
+				original_tag = COG
+				is_subject_of = BEL
 			}
 			NOT = {	
 				OR = {
@@ -6537,21 +6263,9 @@
 		}
 
 		available = { 
-			OR = {
-				AND = {
-					original_tag = BEL
-					BEL = {
-						any_subject_country = {
-							original_tag = COG
-						}
-					}
-				}
-				AND = {
-					original_tag = COG
-					COG = {
-						is_subject_of = BEL
-					}
-				}
+			any_country = {
+				original_tag = COG
+				is_subject_of = BEL
 			}
 			NOT = {	
 				OR = {
@@ -6814,21 +6528,9 @@
 		}
 
 		available = { 
-			OR = {
-				AND = {
-					original_tag = BEL
-					BEL = {
-						any_subject_country = {
-							original_tag = COG
-						}
-					}
-				}
-				AND = {
-					original_tag = COG
-					COG = {
-						is_subject_of = BEL
-					}
-				}
+			any_country = {
+				original_tag = COG
+				is_subject_of = BEL
 			}
 			#NOT = {
 			#	has_global_flag = COG_force_publique_reformed_flag
@@ -7077,21 +6779,9 @@
 		}
 
 		available = { 
-			OR = {
-				AND = {
-					original_tag = BEL
-					BEL = {
-						any_subject_country = {
-							original_tag = COG
-						}
-					}
-				}
-				AND = {
-					original_tag = COG
-					COG = {
-						is_subject_of = BEL
-					}
-				}
+			any_country = {
+				original_tag = COG
+				is_subject_of = BEL
 			}
 			NOT = {	
 				OR = {
@@ -7345,21 +7035,9 @@
 		}
 
 		available = { 
-			OR = {
-				AND = {
-					original_tag = BEL
-					BEL = {
-						any_subject_country = {
-							original_tag = COG
-						}
-					}
-				}
-				AND = {
-					original_tag = COG
-					COG = {
-						is_subject_of = BEL
-					}
-				}
+			any_country = {
+				original_tag = COG
+				is_subject_of = BEL
 			}
 			NOT = {	
 				OR = {
@@ -7515,21 +7193,9 @@
 		}
 
 		available = { 
-			OR = {
-				AND = {
-					original_tag = BEL
-					BEL = {
-						any_subject_country = {
-							original_tag = COG
-						}
-					}
-				}
-				AND = {
-					original_tag = COG
-					COG = {
-						is_subject_of = BEL
-					}
-				}
+			any_country = {
+				original_tag = COG
+				is_subject_of = BEL
 			}
 			NOT = {	
 				OR = {
@@ -7795,21 +7461,9 @@
 		}
 
 		available = { 
-			OR = {
-				AND = {
-					original_tag = BEL
-					BEL = {
-						any_subject_country = {
-							original_tag = COG
-						}
-					}
-				}
-				AND = {
-					original_tag = COG
-					COG = {
-						is_subject_of = BEL
-					}
-				}
+			any_country = {
+				original_tag = COG
+				is_subject_of = BEL
 			}
 			#NOT = {
 			#	has_global_flag = COG_force_publique_reformed_flag
@@ -8243,21 +7897,9 @@
 		}
 
 		available = { 
-			OR = {
-				AND = {
-					original_tag = BEL
-					BEL = {
-						any_subject_country = {
-							original_tag = COG
-						}
-					}
-				}
-				AND = {
-					original_tag = COG
-					COG = {
-						is_subject_of = BEL
-					}
-				}
+			any_country = {
+				original_tag = COG
+				is_subject_of = BEL
 			}
 			NOT = {	
 				OR = {
@@ -8348,21 +7990,9 @@
 		}
 
 		available = { 
-			OR = {
-				AND = {
-					original_tag = BEL
-					BEL = {
-						any_subject_country = {
-							original_tag = COG
-						}
-					}
-				}
-				AND = {
-					original_tag = COG
-					COG = {
-						is_subject_of = BEL
-					}
-				}
+			any_country = {
+				original_tag = COG
+				is_subject_of = BEL
 			}
 			NOT = {	
 				OR = {
@@ -8549,21 +8179,9 @@
 		}
 
 		available = { 
-			OR = {
-				AND = {
-					original_tag = BEL
-					BEL = {
-						any_subject_country = {
-							original_tag = COG
-						}
-					}
-				}
-				AND = {
-					original_tag = COG
-					COG = {
-						is_subject_of = BEL
-					}
-				}
+			any_country = {
+				original_tag = COG
+				is_subject_of = BEL
 			}
 			NOT = {	
 				OR = {
@@ -8673,21 +8291,9 @@
 		}
 
 		available = { 
-			OR = {
-				AND = {
-					original_tag = BEL
-					BEL = {
-						any_subject_country = {
-							original_tag = COG
-						}
-					}
-				}
-				AND = {
-					original_tag = COG
-					COG = {
-						is_subject_of = BEL
-					}
-				}
+			any_country = {
+				original_tag = COG
+				is_subject_of = BEL
 			}
 			NOT = {	
 				OR = {
@@ -8839,21 +8445,9 @@
 		}
 
 		available = { 
-			OR = {
-				AND = {
-					original_tag = BEL
-					BEL = {
-						any_subject_country = {
-							original_tag = COG
-						}
-					}
-				}
-				AND = {
-					original_tag = COG
-					COG = {
-						is_subject_of = BEL
-					}
-				}
+			any_country = {
+				original_tag = COG
+				is_subject_of = BEL
 			}
 			CONGO_at_least_fourteen_focuses_done = yes
 			NOT = {	
@@ -8946,21 +8540,9 @@
 		}
 
 		available = { 
-			OR = {
-				AND = {
-					original_tag = BEL
-					BEL = {
-						any_subject_country = {
-							original_tag = COG
-						}
-					}
-				}
-				AND = {
-					original_tag = COG
-					COG = {
-						is_subject_of = BEL
-					}
-				}
+			any_country = {
+				original_tag = COG
+				is_subject_of = BEL
 			}
 			NOT = { 
 				has_global_flag = COG_force_publique_reformed_flag
@@ -8984,7 +8566,7 @@
 					popup = no
 				} 
 			}
-			add_ideas = COG_brown_water_navy_idea
+			add_ideas = BRA_brown_water_navy_idea
 
 			hidden_effect = {
 				CONGO_one_more_focus_done = yes
@@ -9018,21 +8600,9 @@
 		}
 
 		available = { 
-			OR = {
-				AND = {
-					original_tag = BEL
-					BEL = {
-						any_subject_country = {
-							original_tag = COG
-						}
-					}
-				}
-				AND = {
-					original_tag = COG
-					COG = {
-						is_subject_of = BEL
-					}
-				}
+			any_country = {
+				original_tag = COG
+				is_subject_of = BEL
 			}
 			295 = {
 				OR = {
@@ -9650,21 +9220,9 @@
 		}
 
 		available = { 
-			OR = {
-				AND = {
-					original_tag = BEL
-					BEL = {
-						any_subject_country = {
-							original_tag = COG
-						}
-					}
-				}
-				AND = {
-					original_tag = COG
-					COG = {
-						is_subject_of = BEL
-					}
-				}
+			any_country = {
+				original_tag = COG
+				is_subject_of = BEL
 			}
 			NOT = {
 				has_completed_focus = COG_national_committee_for_liberation
@@ -10089,18 +9647,10 @@
 				}
 				IF = {
 					limit = { NOT = { is_faction_leader = yes } }
-					IF = {
-						limit = {
-							has_dlc = "No Compromise, No Surrender"
-						}
-						set_rule = { can_create_factions = yes }
-						create_faction_from_template = faction_template_COG_african_union_faction
-						add_faction_initiative = 1
+					set_rule = { 
+						can_create_factions	= yes
 					}
-					ELSE = {
-						set_rule = { can_create_factions = yes }
-						create_faction_from_template = faction_template_COG_african_union_faction
-					}
+					create_faction = COG_african_union_faction
 					every_other_country = {
 						limit = { is_subject_of = ROOT }
 						ROOT = {

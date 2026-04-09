@@ -7,11 +7,13 @@ state= {
 	
 	resources={
 		tungsten=1200 # was: 106
-		coal = 50 #initial distribution = with infra 5.6 / 1280 total
 	}
 
 	history={
-		owner = USA
+				owner = USA
+		1936.1.1.13 = {
+			owner = WST
+		}
 		buildings = {
 			infrastructure = 4
 			industrial_complex = 6

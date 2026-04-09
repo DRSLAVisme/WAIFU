@@ -25,7 +25,6 @@ sub_units = {
 		categories = {
 			category_front_line
 			category_light_infantry
-			category_frontline_infantry
 			category_all_infantry
 			category_army
 			category_infantry_and_bicycle
@@ -54,8 +53,7 @@ sub_units = {
 		need = {
 			infantry_equipment = 100
 			squad_equipment = 20
-			support_equipment = 5
-			#horse_equipment = 30
+			horse_equipment = 30
 		}
 	}
 
@@ -129,7 +127,6 @@ sub_units = {
 		categories = {
 			category_front_line
 			category_light_infantry
-			category_all_infantry
 			category_militia
 			category_army
 			category_infantry_and_bicycle
@@ -163,7 +160,7 @@ sub_units = {
 		need = {
 			infantry_equipment = 80
 			squad_equipment = 10
-			#horse_equipment = 10
+			horse_equipment = 10
 		}
 		
 	}
@@ -185,7 +182,6 @@ sub_units = {
 		categories = {
 			category_front_line
 			category_light_infantry
-			category_all_infantry
 			category_militia
 			category_army
 			category_infantry_and_bicycle
@@ -215,7 +211,7 @@ sub_units = {
 	
 		need = {
 			infantry_equipment = 60
-			#horse_equipment = 5
+			horse_equipment = 5
 		}
 	}
 	
@@ -239,7 +235,6 @@ sub_units = {
 		categories = {
 			category_front_line
 			category_light_infantry
-			category_frontline_infantry
 			category_all_infantry
 			category_army
 			category_special_forces
@@ -271,7 +266,7 @@ sub_units = {
 			infantry_equipment = 120
 			squad_equipment = 25
 			sf_equipment = 35
-			#horse_equipment = 20
+			horse_equipment = 20
 		}
 
 		essential = {
@@ -329,7 +324,6 @@ sub_units = {
 		categories = {
 			category_front_line
 			category_light_infantry
-			category_frontline_infantry
 			category_all_infantry
 			category_army
 			category_special_forces
@@ -361,7 +355,7 @@ sub_units = {
 			infantry_equipment = 120
 			squad_equipment = 25
 			sf_equipment = 35
-			#horse_equipment = 20
+			horse_equipment = 20
 		}
 
 		essential = {
@@ -418,7 +412,6 @@ sub_units = {
 		categories = {
 			category_front_line
 			category_light_infantry
-			category_frontline_infantry
 			category_all_infantry
 			category_army
 			category_special_forces
@@ -450,7 +443,7 @@ sub_units = {
 			infantry_equipment = 120
 			squad_equipment = 25
 			sf_equipment = 30
-			#horse_equipment = 20
+			horse_equipment = 20
 		}
 
 		essential = {
@@ -472,77 +465,17 @@ sub_units = {
 			defence = 0.05
 			movement = 0.05
 		}
-		
-	}
-
-	ranger_battalion = {
-		abbreviation = "RANBAT"
-		sprite = infantry
-		map_icon_category = infantry
-		special_forces = yes
-		rangers = yes
-		
-		priority = 601
-		ai_priority = 200
-		active = no
-
-		type = {
-			infantry
-		}
-
-		group = infantry
-
-		categories = {
-			category_front_line
-			category_light_infantry
-			category_frontline_infantry
-			category_all_infantry
-			category_army
-			category_special_forces
-			category_rangers
-			category_special_forces_leg_infantry
-		}
-
-		combat_width = 2
-
-		#Size Definitions
-		max_strength = 25
-		max_organisation = 55
-		default_morale = 0.4
-		manpower = 1000
-
-		#Misc Abilities
-		training_time = 140
-		suppression = 1
-		weight = 0.5
-
-		supply_consumption = 0.1
-		supply_consumption_factor = 0.03
-		breakthrough = 0.2
-
-		transport =	sf_equipment
-
-		need = {
-			infantry_equipment = 120
-			squad_equipment = 30
-			sf_equipment = 30
-			#horse_equipment = 10
-		}
-
-		essential = {
-			sf_equipment
-		}
-
-		forest = {
-			attack = 0.1
-			defence = 0.075
-			movement = 0.075
-		}
 		jungle = {
-			attack = 0.1
-			defence = 0.075
-			movement = 0.075
+			attack = 0.10
+			defence = 0.05
+			movement = 0.05
 		}
+		forest = {
+			attack = 0.10
+			defence = 0.05
+			movement = 0.05
+		}
+		
 	}
 
 	paratrooper = {
@@ -564,7 +497,6 @@ sub_units = {
 		categories = {
 			category_front_line
 			category_light_infantry
-			category_frontline_infantry
 			category_all_infantry
 			category_army
 			category_special_forces
@@ -753,7 +685,8 @@ sub_units = {
 		transport = mechanized_equipment
 
 		need = {
-			mechanized_equipment = 80
+			mechanized_equipment = 70
+			motorized_equipment = 10
 			infantry_equipment = 125
 			squad_equipment = 25
 		}
@@ -804,10 +737,10 @@ sub_units = {
 		combat_width = 2
 		
 		#Size Definitions
-		max_strength = 20
-		max_organisation = 45
-		default_morale = 0.25
-		maximum_speed = 0.25
+		max_strength = 25
+		max_organisation = 50
+		default_morale = 0.3
+		maximum_speed = 0.6
 		manpower = 1000
 
 		#Misc Abilities
@@ -816,19 +749,13 @@ sub_units = {
 		weight = 0.5
 		
 		supply_consumption = 0.07
-
-		transport = infantry_equipment
 	
 		need = {
 			infantry_equipment = 100
-			support_equipment = 10
-			squad_equipment = 10		
+			support_equipment = 10			
 		}
 
 		forest = {
-			movement = 0.00
-		}
-		jungle = {
 			movement = 0.00
 		}
 		hills = {
@@ -917,7 +844,6 @@ sub_units = {
 		categories = {
 			category_front_line
 			category_light_infantry
-			category_frontline_infantry
 			category_all_infantry
 			category_army
 			category_special_forces
@@ -952,7 +878,7 @@ sub_units = {
 			infantry_equipment = 150
 			squad_equipment = 25
 			sf_equipment = 30
-			#horse_equipment = 20
+			horse_equipment = 20
 		}
 
 		essential = {
@@ -1084,7 +1010,6 @@ sub_units = {
 			category_light_infantry
 			category_all_infantry
 			category_army
-			category_militia
 		}
 		
 		combat_width = 2
@@ -1125,10 +1050,8 @@ sub_units = {
 		categories = {
 			category_front_line
 			category_light_infantry
-			category_frontline_infantry
 			category_all_infantry
 			category_army
-			category_militia
 		}
 		
 		combat_width = 2

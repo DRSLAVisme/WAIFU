@@ -7,13 +7,11 @@ state={
 	
 	resources={
 		steel=260 # was: 36
-		coal = 20 #initial distribution
 	}
 
 	history={
 		owner = FRA
-		add_core_of = MOR
-
+		add_core_of = WST
 		victory_points = {
 			1145 5 
 		}

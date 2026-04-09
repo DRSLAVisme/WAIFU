@@ -7,17 +7,16 @@ state={
 	history=
 	{
 		owner = ENG
+		1936.1.1.13 = {
+			owner = WST
+		}
 		buildings = {
 			infrastructure = 3
 			13019 = {
 				naval_base = 1
 			}
 		}
-		add_core_of = ENG
-		strategic_state_location = {
-			favorable_approach = 13019
-		}
-		
+		add_core_of = WST #ENG
 	}
 	
 	provinces={

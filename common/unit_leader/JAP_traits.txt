@@ -4,7 +4,6 @@ leader_traits = {
 ##################################
 # Common Traits
 ##################################
-
 	JAP_samurai_lineage = { 
 		type = all
 		trait_type = personality_trait
@@ -13,7 +12,7 @@ leader_traits = {
 		}
 		allowed = {
 			FROM = {
-				original_tag = JAP
+				tag = JAP
 			}
 		}
 		modifier = {
@@ -61,7 +60,7 @@ leader_traits = {
 		}
 		allowed = {
 			FROM = {
-				original_tag = JAP
+				tag = JAP
 			}
 		}
 		modifier = {

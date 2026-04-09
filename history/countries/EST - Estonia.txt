@@ -16,6 +16,8 @@ add_ideas = {
 # 	}
 # }
 
+# MP_garrison_division_standard = yes
+
 recruit_character = EST_konstantin_pats
 recruit_character = EST_artur_sirk
 recruit_character = EST_johannes_kabin
@@ -64,12 +66,11 @@ set_technology = {
 	infantry_weapons = 1
 	infantry_weapons1 = 1
 	gw_artillery = 1
-	early_fighter = 1
+	#early_fighter = 1
 	tech_support = 1
 	support_weapons = 1
 	basic_train = 1
 }
-
 if = {
 	limit = { not = { has_dlc = "Man the Guns" } }
 	set_technology = {
@@ -138,7 +139,12 @@ set_convoys = 5
 		support_weapons = 1
 
 		#doctrines
-		#air_superiority = 1
+		air_superiority = 1
+		grand_battle_plan = 1
+		trench_warfare = 1
+		fleet_in_being = 1
+		battlefleet_concentration = 1
+		convoy_sailing = 1
 
 		#electronics
 		electronic_mechanical_engineering = 1
@@ -160,10 +166,6 @@ set_convoys = 5
 		dispersed_industry = 1
 		dispersed_industry2 = 1
 	}
-
-set_grand_doctrine = grand_battleplan
-set_grand_doctrine = new_fleet_in_being
-set_grand_doctrine = new_strategic_destruction
 	if = {
 		limit = { not = { has_dlc = "Man the Guns" } }
 		set_technology = {

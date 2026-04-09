@@ -5,13 +5,15 @@ state={
 	manpower = 1035790
 	resources={
 		oil=300 # was: 20
-		coal = 100 # initial distribution = with infra 14 / 1280 total
 	}
 	
 	state_category = town
 
 	history={
-		owner = USA
+				owner = USA
+		1936.1.1.13 = {
+			owner = WST
+		}
 		buildings = {
 			infrastructure = 4
 			industrial_complex = 15

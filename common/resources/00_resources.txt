@@ -35,9 +35,4 @@ resources = {
 		cic = 0.02
 		convoys = 0.01
 	}
-	coal = {
-		icon_frame = 7
-		cic = 0.01
-		convoys = 0.01
-	}
 }

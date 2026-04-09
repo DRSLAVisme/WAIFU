@@ -1,19 +1,20 @@
-state = {
-	id = 535
-	name = "STATE_535" # was Koshinetsu, is actually Hokuriku
+
+state={
+	id=535
+	name="STATE_535" # Koshinetsu
 	manpower = 3871000
 	state_category = metropolis
 	
-	resources = {
-		steel=270 # was: 35
-		tungsten = 80 # was: 10
+	resources={
+		steel=450 # was: 35
 	}
 
-	history = {
-
-		owner = JAP
+	history={
+				owner = JAP
+        1936.1.1.13 = {
+            owner = WST 	
+		}	
 		add_core_of = JAP
-
 		buildings = {
 		
 			arms_factory = 8
@@ -25,14 +26,14 @@ state = {
 		}
 		
 		victory_points = {
-			10032 15 # Kanazawa
+			10032 15
 		}
 
 	}
 
-	provinces = {
-		998 7102 7217 10032 
+	provinces={
+		998 7102 7217 10015 10032 
 	}
 
-	local_supplies = 0.0 
+	local_supplies=0.0 
 }

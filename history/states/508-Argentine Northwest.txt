@@ -6,7 +6,6 @@ state = {
 	state_category = town
 
 	history={
-		owner = OBG
 		#owner = ARG
 		#add_core_of = ARG
 		# buildings = {

@@ -11,27 +11,17 @@ state={
 		add_core_of = CHI
 		#add_core_of = PRC
 		victory_points = {
-			1319 10 # Kunming
+			1319 10 
 		}
-
-		victory_points = {
-			4501 1 # Mengzi
-		}
-
-		victory_points = {
-			12262 1 # Pu'er
-		}
-
-		victory_points = {
-			5072 1 # Zhenxiong
-		}
-
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 1
 			arms_factory = 2
 
 
+		}		
+		1936.1.1.13 = {
+			owner = WST	
 		}
 		1938.10.25 = {
 			if = {
@@ -39,17 +29,21 @@ state={
 					NOT = {
 						has_dlc = "Waking the Tiger" 
 					}
+
 				}
 				CHI = {
 					transfer_state = PREV
+
 				}
+
 			}
+
 		}
 
 	}
 
 	provinces={
-		1114 1172 1196 1319 1383 1522 1653 4192 4501 5072 7446 7606 8023 10346 10776 12262 12282 12841
+		1114 1172 1196 1319 1383 1522 1653 4501 7446 7606 8023 10346 10776 12262 12282 
 	}
 	manpower=10994500
 	buildings_max_level_factor=1.000

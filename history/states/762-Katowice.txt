@@ -7,7 +7,6 @@ state = {
 	resources = {
 		steel = 190 # was: 60
 		aluminium = 70 # was: 20
-		coal = 320 # initial distribution
 	}
 
 	state_category = city

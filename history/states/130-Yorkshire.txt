@@ -8,7 +8,6 @@ state={
 	
 	resources={
 		steel=710 # was: 120
-		coal = 510 # initial distribution
 	}
 
 	history={

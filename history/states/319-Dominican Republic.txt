@@ -11,7 +11,6 @@ state=
 	# }
 	history=
 	{
-		owner = OBG
 		#owner = DOM
 		# buildings = {
 		# 	infrastructure = 4

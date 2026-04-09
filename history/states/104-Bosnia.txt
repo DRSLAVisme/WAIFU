@@ -9,7 +9,6 @@ state={
 	
 	resources={
 		aluminium=70 # was: 10
-		coal = 20 # initial distribution
 	}
 
 	history={

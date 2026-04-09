@@ -7,20 +7,16 @@ state={
 	state_category = pastoral
 
 	history={
+		owner = SOV
 		victory_points = {
 			4333 1
 		}
 		buildings = {
 			infrastructure = 4
 		}
-		owner = SOV
-		# owner = KSR
-		# add_core_of = KSR
+		add_core_of = SOV
 
-		# 1936.1.2 = {
-		# 	owner = SOV
-		# 	remove_core_of = KSR
-		# }
+		 
 
 	}
 

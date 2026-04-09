@@ -1,11 +1,10 @@
 state = {
 	id = 649
 	name = "STATE_649"
-	state_category = small_island
+	state_category = tiny_island
 	manpower=1 #11532
-
-	history = {
-		owner = OBG
+	history=
+	{
 		#owner = ECU
 		# buildings = {
 		# 	infrastructure = 1
@@ -19,8 +18,7 @@ state = {
 		# }
 		
 	}
+	provinces= { 5023 }
 
-	provinces = { 5023 }
-
-	local_supplies = 0.0 
+	local_supplies=0.0 
 }

@@ -3,7 +3,7 @@ state={
 	name="STATE_732"
 
 	history={
-
+		owner = SOV
 		victory_points = {
 			12583 1
 		}
@@ -11,14 +11,9 @@ state={
 			infrastructure = 1
 
 		}
-		owner = SOV
-		# owner = KSR
-		# add_core_of = KSR
+		add_core_of = SOV
 
-		# 1936.1.2 = {
-		# 	owner = SOV
-		# 	remove_core_of = KSR
-		# }
+		 
 
 	}
 

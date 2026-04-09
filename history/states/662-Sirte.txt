@@ -11,11 +11,12 @@ state={
 		buildings = {
 			infrastructure = 1
 		}
-		add_core_of = LBA
+		add_core_of = WST
+
 	}
 	
 	provinces={
-		7076 7136 8069 13073 13385 12866 13386 13387 13388 13389
+		7076 7136 8069 13073 13379 12866 13380 13381 13382 13383
 	}
 
 	local_supplies=0.0 

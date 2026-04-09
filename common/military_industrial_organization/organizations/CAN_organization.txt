@@ -35,9 +35,6 @@ CAN_kingston_shipbuilding_organization = {
 	allowed = {
 		original_TAG = CAN
 	}
-	available = {
-		owner = { has_completed_focus = CAN_carrier_primacy }
-	}
 }
 
 CAN_halifax_shipyard_organization = {
@@ -85,7 +82,7 @@ CAN_fairchild_aircraft_ltd_organization = {
 		has_dlc = "Together for Victory"
 	}
 	available = {
-		owner = { has_completed_focus = CAN_carrier_aircraft }
+		owner = { has_completed_focus = CAN_cookie_carriers }
 	}
 }
 
@@ -98,7 +95,7 @@ CAN_handley_page_organization = {
 		has_dlc = "Together for Victory"
 	}
 	available = {
-		owner = { has_completed_focus = CAN_carrier_primacy }
+		owner = { has_completed_focus = CAN_cookie_carriers }
 	}
 }
 

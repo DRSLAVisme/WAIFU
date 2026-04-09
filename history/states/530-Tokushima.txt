@@ -3,11 +3,13 @@ state = {
 	name = "STATE_530" # Shikoku
 	manpower = 3310000
 
-	state_category = town # was large_city
-
-	history = {
-
-		owner = JAP
+	state_category = large_city
+	history=
+	{
+				owner = JAP
+        1936.1.1.13 = {
+            owner = WST 	
+		}	
 		add_core_of = JAP
 
 		buildings = {
@@ -16,9 +18,7 @@ state = {
 			
 			arms_factory = 5
 			industrial_complex = 10
-			4179 = {
-				naval_base = 1
-			}
+
 		}
 		
 		victory_points = {

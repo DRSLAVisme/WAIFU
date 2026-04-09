@@ -10,7 +10,6 @@ state = {
 	state_category = rural
 
 	history={
-		owner = OBG
 		#owner = ARG
 		# buildings = {
 		# 	infrastructure = 5

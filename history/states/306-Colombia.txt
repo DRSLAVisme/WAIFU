@@ -7,7 +7,6 @@ state={
 	state_category = city
 	
 	history={
-		owner = OBG
 		#owner = COL
 		# buildings = {
 		# 	infrastructure = 3

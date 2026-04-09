@@ -2,15 +2,17 @@
 state = {
 	id = 531
 	name = "STATE_531" # Kansai
-	manpower = 12015000 # was 11015000
+	manpower = 11015000
 	state_category = megalopolis
 	resources={
 		aluminium=160 # was: 6
 	}
 
-	history = {
-
-		owner = JAP
+	history={
+				owner = JAP
+        1936.1.1.13 = {
+            owner = WST 	
+		}	
 		add_core_of = JAP
 
 		buildings = {
@@ -35,10 +37,6 @@ state = {
 
 		victory_points = {
 			11960 20 # Kyoto
-		}
-
-		victory_points = {
-			1136 1 # Maizuru
 		}
 
 		1939.1.1 = {
